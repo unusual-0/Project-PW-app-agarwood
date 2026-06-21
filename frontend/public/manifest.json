@@ -1,0 +1,16 @@
+{
+  "short_name": "Agarwood Ops",
+  "name": "Agarwood Field Operations",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0a0f0a",
+  "background_color": "#0a0f0a"
+}

@@ -1,0 +1,17 @@
+# Node dependencies
+**/node_modules/
+
+# Production builds
+**/dist/
+**/build/
+
+# Sensitive credentials & environment files
+**/.env
+**/service-account.json
+
+# Local log files
+*.log
+**/logs/
+
+# Backup Archives
+*.zip
